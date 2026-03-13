@@ -1,0 +1,10 @@
+tts/tmp/*.mp3
+tts/tmp/*.wav
+tts/tmp/player.pid
+tts/tmp/server.pid
+.pytest_tmp/
+__pycache__/
+*.pyc
+.pytest_cache/
+docs/
+.claude/
